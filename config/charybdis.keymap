@@ -31,14 +31,14 @@
 &none             &kp Q             &kp W             &kp E             &kp R             &kp T             &kp Y             &kp U             &kp I             &kp O             &kp P             &none
 &none             &kp A             &kp S             &kp D             &kp F             &kp G             &kp H             &kp J             &kp K             &kp L             &kp SEMI          &none
 &none             &kp Z             &kp X             &kp C             &kp V             &kp B             &kp N             &kp M             &kp COMMA         &kp DOT           &kp FSLH          &none
-                                                      &mt LCTL ESC      &lt FN_1 SPACE    &lt FN_2 TAB      &mt LALT ENTER    &kp LSHFT
+                                                      &mt LCTRL ESC     &lt FN_1 SPACE    &lt FN_2 TAB      &mt LALT ENTER    &kp LSHFT
                                                                         &none             &none             &none >; };
     FN_1 { label = "FN_1"; bindings = <
 &none             &none             &none             &none             &none             &none             &none             &none             &none             &none             &none             &none
 &none             &kp PG_UP         &kp BSPC          &kp UP            &kp DEL           &kp HOME          &kp GRAVE         &kp N7            &kp N8            &kp N9            &kp N0            &none
 &none             &kp PG_DN         &kp LEFT          &kp DOWN          &kp RIGHT         &kp END           &kp MINUS         &kp N4            &kp N5            &kp N6            &kp SQT           &none
 &none             &kp LBKT          &mkp RCLK         &mkp MCLK         &mkp LCLK         &kp RBKT          &kp EQUAL         &kp N1            &kp N2            &kp N3            &kp BSLH          &none
-                                                      &sk LCTL          &none             &sk LGUI          &sk LALT          &sk LSHFT
+                                                      &sk LCTRL         &none             &sk LGUI          &sk LALT          &sk LSHFT
                                                                         &none             &none             &none >; };
     FN_2 { label = "FN_2"; bindings = <
 &none             &none             &none             &none             &none             &none             &none             &none             &none             &none             &none             &none
