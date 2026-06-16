@@ -49,7 +49,7 @@ layers:
   - {t: ., s: '>'}
   - {t: /, s: '?'}
   - {type: none}
-  - {t: '$$mdi:keyboard-esc$$', h: LCTL}
+  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-control$$'}
   - {t: '$$mdi:keyboard-space$$', h: FN_1}
   - {t: '$$mdi:keyboard-tab$$', h: FN_2}
   - {t: '$$mdi:keyboard-return$$', h: '$$mdi:apple-keyboard-option$$'}
@@ -106,7 +106,7 @@ layers:
   - {t: ' 3 ', s: '#'}
   - {t: \, s: '|'}
   - {type: none}
-  - {t: LCTL, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
   - {type: held}
   - {t: '$$mdi:microsoft-windows$$', h: '$$mdi:gesture-tap-hold$$'}
   - {t: '$$mdi:apple-keyboard-option$$', h: '$$mdi:gesture-tap-hold$$'}
