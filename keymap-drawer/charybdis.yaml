@@ -121,13 +121,13 @@ layers:
   - BT DISC2
   - BT DISC3
   - BT DISC4
-  - BT CLR
+  - studio unlock
   - KP NLCK
   - KP DIVIDE
   - KP MULTIPLY
   - KP MINUS
   - boot loader
-  - studio unlock
+  - BT CLR
   - BT SEL0
   - BT SEL1
   - BT SEL2
