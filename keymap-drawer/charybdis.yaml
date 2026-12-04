@@ -152,10 +152,10 @@ layers:
   - KP ENTER
   - OUT USB
   - {t: '$$mdi:menu-down$$', type: trans}
-  - AL CAL
-  - AL EMAIL
-  - AL CALC
-  - AL BROWSER
+  - SLEEP
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
   - BT NXT
   - PAUSE BREAK
   - KP 1
