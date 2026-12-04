@@ -152,7 +152,7 @@ layers:
   - KP ENTER
   - OUT USB
   - {t: '$$mdi:menu-down$$', type: trans}
-  - SLEEP
+  - AC SEARCH
   - AL EMAIL
   - AL CALC
   - AL WWW
