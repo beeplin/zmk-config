@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: charybdis}
 layers:
   BASE:
-  - {t: '`', s: '~'}
+  - $$mdi:keyboard-esc$$
   - {t: ' 1 ', s: '!'}
   - {t: ' 2 ', s: '@'}
   - {t: ' 3 ', s: '#'}
@@ -12,229 +12,162 @@ layers:
   - {t: ' 8 ', s: '*'}
   - {t: ' 9 ', s: (}
   - {t: ' 0 ', s: )}
-  - {t: ']', s: '}'}
+  - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:keyboard-tab$$
   - Q
   - W
-  - F
-  - P
-  - B
-  - J
-  - L
-  - U
-  - Y
-  - {t: ;, s: ':'}
-  - {t: '[', s: '{'}
-  - $$mdi:apple-keyboard-control$$
-  - A
-  - R
-  - S
-  - T
-  - G
-  - M
-  - N
   - E
+  - R
+  - T
+  - Y
+  - U
   - I
   - O
+  - P
   - {t: '''', s: '"'}
+  - $$mdi:apple-keyboard-caps$$
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - {t: ;, s: ':'}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:apple-keyboard-shift$$
   - Z
   - X
   - C
-  - D
   - V
-  - K
-  - H
+  - B
+  - N
+  - M
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - '&td_RSHFT_CW'
-  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:microsoft-windows$$
   - {t: '$$mdi:keyboard-space$$', h: FN_1}
-  - {t: '$$mdi:keyboard-return$$', h: FN_2}
-  - {t: '=', h: '$$mdi:apple-keyboard-option$$', s: +}
-  - {t: '-', h: '$$mdi:apple-keyboard-control$$', s: _}
-  - {t: '$$mdi:microsoft-windows$$', h: '$$mdi:gesture-tap-hold$$'}
-  - {t: INS, h: FN_3}
-  - {t: \, h: '$$mdi:microsoft-windows$$', s: '|'}
-  FN_1:
-  - '~'
-  - {t: ' 0 ', s: )}
-  - {t: ' 9 ', s: (}
-  - {t: ' 8 ', s: '*'}
-  - {t: ' 7 ', s: '&'}
-  - {t: ' 6 ', s: ^}
-  - '%'
-  - $
-  - '#'
-  - '@'
-  - '!'
-  - '}'
-  - $$mdi:keyboard-tab$$
-  - PGUP
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:arrow-up-bold$$
-  - $$mdi:backspace-reverse-outline$$
-  - HOME
-  - ^
-  - '&'
-  - '*'
-  - (
-  - )
-  - '{'
   - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:keyboard-space$$
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-option$$
+  - $$mdi:apple-keyboard-option$$
+  FN_1:
+  - F11
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F12
+  - {t: '`', s: '~'}
+  - PGUP
+  - HOME
+  - $$mdi:arrow-up-bold$$
+  - END
+  - INS
+  - $$mdi:skip-previous$$
+  - MB4
+  - $$mdi:pan-up$$
+  - MB5
+  - $$mdi:volume-high$$
+  - $$mdi:brightness-5$$
+  - FN_2
   - PGDN
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - END
-  - <
-  - '>'
+  - $$mdi:backspace-reverse-outline$$
+  - $$mdi:skip-next$$
+  - $$mdi:pan-left$$
+  - $$mdi:pan-down$$
+  - $$mdi:pan-right$$
+  - $$mdi:volume-low$$
+  - $$mdi:brightness-4$$
+  - {t: '$$mdi:menu-down$$', type: trans}
   - {t: '-', s: _}
   - {t: '=', s: +}
-  - ':'
-  - '"'
-  - $$mdi:apple-keyboard-shift$$
-  - {t: ' 1 ', s: '!'}
-  - {t: ' 2 ', s: '@'}
-  - {t: ' 3 ', s: '#'}
-  - {t: ' 4 ', s: $}
-  - {t: ' 5 ', s: '%'}
-  - {t: ' 6 ', s: ^}
-  - {t: ' 7 ', s: '&'}
-  - {t: ' 8 ', s: '*'}
-  - {t: ' 9 ', s: (}
-  - {t: ' 0 ', s: )}
-  - {t: '?', h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
-  - {t: '$$mdi:keyboard-space$$', type: held}
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: +, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: _, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: '$$mdi:microsoft-windows$$', h: '$$mdi:gesture-tap-hold$$'}
-  - {t: INS, h: FN_3}
-  - {t: '|', h: '$$mdi:microsoft-windows$$'}
-  FN_2:
-  - {t: '''', s: '"'}
   - {t: '[', s: '{'}
-  - {t: '=', s: +}
-  - {t: '-', s: _}
   - {t: ']', s: '}'}
   - {t: \, s: '|'}
-  - A
-  - V
-  - C
-  - X
-  - Z
-  - F4
-  - {t: KP PLUS, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: ;, s: ':'}
-  - Y
-  - U
-  - L
-  - J
-  - HOME
-  - $$mdi:backspace-reverse-outline$$
-  - $$mdi:arrow-up-bold$$
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - PGUP
-  - {t: '$$mdi:keyboard-tab$$', h: '$$mdi:apple-keyboard-option$$'}
-  - {t: KP MINUS, h: '$$mdi:apple-keyboard-control$$'}
-  - O
-  - I
-  - E
-  - N
-  - M
-  - END
-  - $$mdi:arrow-left-bold$$
-  - $$mdi:arrow-down-bold$$
-  - $$mdi:arrow-right-bold$$
-  - PGDN
-  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-control$$'}
-  - {t: KP MULTIPLY, h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: /, s: '?'}
-  - {t: ., s: '>'}
-  - {t: ',', s: <}
-  - H
-  - K
-  - MB4
+  - $$mdi:play-pause$$
   - $$mdi:mouse-left-click-outline$$
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
-  - MB5
-  - {t: APP, h: '$$mdi:apple-keyboard-shift$$'}
-  - APP
-  - $$mdi:apple-keyboard-option$$
+  - $$mdi:volume-off$$
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
   - {type: held}
-  - {t: '$$mdi:keyboard-return$$', h: '$$mdi:apple-keyboard-option$$'}
-  - {t: '$$mdi:keyboard-space$$', h: '$$mdi:apple-keyboard-control$$'}
-  - {t: '$$mdi:microsoft-windows$$', h: '$$mdi:gesture-tap-hold$$'}
-  - '&lm 3 LALT'
-  - {t: INS, h: '$$mdi:microsoft-windows$$'}
-  FN_3:
-  - {t: BASE, h: toggle}
-  - {t: FN_1, h: toggle}
-  - {t: FN_2, h: toggle}
-  - $$mdi:printer-outline$$
-  - SLCK
-  - PAUSE BREAK
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - APP
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  FN_2:
+  - boot loader
+  - BT DISC0
+  - BT DISC1
+  - BT DISC2
+  - BT DISC3
+  - BT DISC4
+  - BT CLR
+  - KP NLCK
+  - KP DIVIDE
+  - KP MULTIPLY
+  - KP MINUS
+  - boot loader
+  - studio unlock
   - BT SEL0
   - BT SEL1
   - BT SEL2
   - BT SEL3
   - BT SEL4
-  - BT CLR
-  - {t: '$$mdi:skip-previous$$', h: '$$mdi:apple-keyboard-option$$'}
-  - F12
-  - F9
-  - F8
-  - F7
-  - $$mdi:volume-high$$
-  - KP NUM
+  - $$mdi:printer-outline$$
   - KP 7
   - KP 8
   - KP 9
-  - KP MINUS
-  - $$mdi:brightness-5$$
-  - {t: '$$mdi:skip-next$$', h: '$$mdi:apple-keyboard-control$$'}
-  - F11
-  - F6
-  - F5
-  - F4
-  - $$mdi:volume-low$$
-  - KP DIVIDE
+  - KP PLUS
+  - OUT BLE
+  - {type: held}
+  - AC HOME
+  - AC BACK
+  - AC REFRESH
+  - AC FORWARD
+  - BT PRV
+  - SLCK
   - KP 4
   - KP 5
   - KP 6
-  - KP PLUS
-  - $$mdi:brightness-4$$
-  - {t: '$$mdi:play-pause$$', h: '$$mdi:apple-keyboard-shift$$'}
-  - F10
-  - F3
-  - F2
-  - F1
-  - $$mdi:volume-off$$
-  - KP MULTIPLY
+  - KP ENTER
+  - OUT USB
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - SLEEP
+  - AL EMAIL
+  - AL CALC
+  - AL BROWSER
+  - BT NXT
+  - PAUSE BREAK
   - KP 1
   - KP 2
   - KP 3
-  - KP ENTER
-  - $$mdi:apple-keyboard-shift$$
-  - AL CALC
-  - {t: AL EMAIL, type: held alternate}
-  - $$mdi:apple-keyboard-option$$
-  - {t: KP DOT, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: KP 0, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: '$$mdi:microsoft-windows$$', h: '$$mdi:gesture-tap-hold$$'}
+  - KP DOT
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
   - {type: held}
-  - $$mdi:apple-keyboard-caps$$
-combos:
-- p: [49, 50]
-  k: '&lm 2 LALT'
-  l: [BASE]
-- p: [28, 29, 40, 41]
-  k: boot loader
-  l: [FN_3]
-- p: [30, 31, 42, 43]
-  k: boot loader
-  l: [FN_3]
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - KP 0
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
+  - {t: '$$mdi:menu-down$$', type: trans}
