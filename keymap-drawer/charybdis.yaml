@@ -153,9 +153,9 @@ layers:
   - OUT USB
   - {t: '$$mdi:menu-down$$', type: trans}
   - SLEEP
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
+  - AL EMAIL
+  - AL CALC
+  - AL WWW
   - BT NXT
   - PAUSE BREAK
   - KP 1
