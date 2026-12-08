@@ -33,7 +33,7 @@
 &sk LCTRL         &kp PG_DN         &kp LEFT          &kp DOWN          &kp RIGHT         &kp END           &kp C_NEXT        &mkp MB4          &msc SCRL_DOWN    &mkp MB5          &kp MINUS         &kp C_VOL_DN
 &sk LSHFT         &kp ENTER         &mkp RCLK         &mkp MCLK         &mkp LCLK         &kp INS           &kp C_PP          &kp KP_PLUS       &kp KP_MINUS      &kp KP_MULTIPLY   &kp KP_DIVIDE     &kp C_MUTE
                                                       &trans            &trans            &trans            &trans            &trans
-                                                                        &trans            &bt BT_CLR        &bootloader >; };
+                                                                        &trans            &bt BT_CLR        &trans >; };
 //     FN_2 { label = "FN_2"; bindings = <
 // &bootloader       &bt BT_DISC 0     &bt BT_DISC 1     &bt BT_DISC 2     &bt BT_DISC 3     &bt BT_DISC 4     &studio_unlock    &kp KP_NLCK       &kp KP_DIVIDE     &kp KP_MULTIPLY   &kp KP_MINUS      &bootloader
 // &bt BT_CLR        &bt BT_SEL 0      &bt BT_SEL 1      &bt BT_SEL 2      &bt BT_SEL 3      &bt BT_SEL 4      &kp PSCRN         &kp KP_N7         &kp KP_N8         &kp KP_N9         &kp KP_PLUS       &out OUT_BLE
