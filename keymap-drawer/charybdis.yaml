@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: charybdis}
 layers:
   BASE:
-  - $$mdi:keyboard-esc$$
+  - {t: '`', s: '~'}
   - {t: ' 1 ', s: '!'}
   - {t: ' 2 ', s: '@'}
   - {t: ' 3 ', s: '#'}
@@ -12,7 +12,7 @@ layers:
   - {t: ' 8 ', s: '*'}
   - {t: ' 9 ', s: (}
   - {t: ' 0 ', s: )}
-  - {t: '$$mdi:backspace$$', type: backspace}
+  - {t: ']', s: '}'}
   - $$mdi:keyboard-tab$$
   - Q
   - W
@@ -24,8 +24,8 @@ layers:
   - I
   - O
   - P
-  - {t: '''', s: '"'}
-  - $$mdi:apple-keyboard-caps$$
+  - {t: '[', s: '{'}
+  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-control$$'}
   - A
   - S
   - D
@@ -36,7 +36,7 @@ layers:
   - K
   - L
   - {t: ;, s: ':'}
-  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - {t: '''', s: '"'}
   - $$mdi:apple-keyboard-shift$$
   - Z
   - X
@@ -48,17 +48,17 @@ layers:
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - $$mdi:apple-keyboard-shift$$
-  - $$mdi:microsoft-windows$$
-  - {t: '$$mdi:keyboard-space$$', h: FN_1}
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:keyboard-space$$
-  - $$mdi:apple-keyboard-shift$$
+  - {t: \, s: '|'}
   - $$mdi:apple-keyboard-option$$
+  - {t: '$$mdi:keyboard-space$$', h: FN_1}
+  - $$mdi:microsoft-windows$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-shift$$
+  - key repeat
   - $$mdi:apple-keyboard-option$$
   FN_1:
-  - F11
+  - F12
   - F1
   - F2
   - F3
@@ -69,105 +69,48 @@ layers:
   - F8
   - F9
   - F10
-  - F12
-  - {t: '`', s: '~'}
+  - F11
+  - $$mdi:apple-keyboard-caps$$
   - PGUP
-  - HOME
+  - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:arrow-up-bold$$
-  - END
-  - INS
+  - $$mdi:backspace-reverse-outline$$
+  - HOME
   - $$mdi:skip-previous$$
-  - MB4
+  - $$mdi:printer-outline$$
   - $$mdi:pan-up$$
-  - MB5
+  - $$mdi:alpha-w-box$$
+  - {t: '=', s: +}
   - $$mdi:volume-high$$
-  - $$mdi:brightness-5$$
-  - FN_2
+  - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
   - PGDN
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - $$mdi:backspace-reverse-outline$$
+  - END
   - $$mdi:skip-next$$
-  - $$mdi:pan-left$$
+  - MB4
   - $$mdi:pan-down$$
-  - $$mdi:pan-right$$
-  - $$mdi:volume-low$$
-  - $$mdi:brightness-4$$
-  - {t: '$$mdi:menu-down$$', type: trans}
+  - MB5
   - {t: '-', s: _}
-  - {t: '=', s: +}
-  - {t: '[', s: '{'}
-  - {t: ']', s: '}'}
-  - {t: \, s: '|'}
-  - $$mdi:play-pause$$
-  - $$mdi:mouse-left-click-outline$$
-  - $$mdi:mouse-scroll-wheel$$
+  - $$mdi:volume-low$$
+  - {t: '$$mdi:apple-keyboard-shift$$', h: '$$mdi:gesture-tap-hold$$'}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:mouse-right-click-outline$$
+  - $$mdi:mouse-scroll-wheel$$
+  - $$mdi:mouse-left-click-outline$$
+  - INS
+  - $$mdi:play-pause$$
+  - KP PLUS
+  - KP MINUS
+  - KP MULTIPLY
+  - KP DIVIDE
   - $$mdi:volume-off$$
   - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
   - {type: held}
   - {t: '$$mdi:menu-down$$', type: trans}
   - {t: '$$mdi:menu-down$$', type: trans}
-  - APP
   - {t: '$$mdi:menu-down$$', type: trans}
   - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  FN_2:
-  - boot loader
-  - BT DISC0
-  - BT DISC1
-  - BT DISC2
-  - BT DISC3
-  - BT DISC4
-  - studio unlock
-  - KP NLCK
-  - KP DIVIDE
-  - KP MULTIPLY
-  - KP MINUS
-  - boot loader
   - BT CLR
-  - BT SEL0
-  - BT SEL1
-  - BT SEL2
-  - BT SEL3
-  - BT SEL4
-  - $$mdi:printer-outline$$
-  - KP 7
-  - KP 8
-  - KP 9
-  - KP PLUS
-  - OUT BLE
-  - {type: held}
-  - AC HOME
-  - AC BACK
-  - AC REFRESH
-  - AC FORWARD
-  - BT PRV
-  - SLCK
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP ENTER
-  - OUT USB
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - AC SEARCH
-  - AL EMAIL
-  - AL CALC
-  - AL WWW
-  - BT NXT
-  - PAUSE BREAK
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP DOT
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {type: held}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - KP 0
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
-  - {t: '$$mdi:menu-down$$', type: trans}
+  - boot loader
