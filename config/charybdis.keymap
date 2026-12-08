@@ -3,7 +3,7 @@
 
 #define BASE 0
 #define FN_1 1
-#define FN_2 2
+// #define FN_2 2
 
 #define TAPPING_TERM_MS 150
 
@@ -21,25 +21,25 @@
 / {
   keymap { compatible = "zmk,keymap";
     BASE { label = "BASE"; bindings = <
-&kp ESC           &kp N1            &kp N2            &kp N3            &kp N4            &kp N5            &kp N6            &kp N7            &kp N8            &kp N9            &kp N0            &kp BSPC
-&kp TAB           &kp Q             &kp W             &kp E             &kp R             &kp T             &kp Y             &kp U             &kp I             &kp O             &kp P             &kp SQT
-&kp CAPS          &kp A             &kp S             &kp D             &kp F             &kp G             &kp H             &kp J             &kp K             &kp L             &kp SEMI          &kp ENTER
-&kp LSHFT         &kp Z             &kp X             &kp C             &kp V             &kp B             &kp N             &kp M             &kp COMMA         &kp DOT           &kp FSLH          &kp RSHFT
-                                                      &kp LGUI          &lt FN_1 SPACE    &kp LCTRL         &kp RCTRL         &kp SPACE
-                                                                        &kp LSHFT         &kp LALT          &kp RALT >; };
+&kp GRAVE         &kp N1            &kp N2            &kp N3            &kp N4            &kp N5            &kp N6            &kp N7            &kp N8            &kp N9            &kp N0            &kp RBKT
+&kp TAB           &kp Q             &kp W             &kp E             &kp R             &kp T             &kp Y             &kp U             &kp I             &kp O             &kp P             &kp LBKT
+&mt LCTRL ESC     &kp A             &kp S             &kp D             &kp F             &kp G             &kp H             &kp J             &kp K             &kp L             &kp SEMI          &kp SQT
+&kp LSHFT         &kp Z             &kp X             &kp C             &kp V             &kp B             &kp N             &kp M             &kp COMMA         &kp DOT           &kp FSLH          &kp BSLH
+                                                      &kp LALT          &lt FN_1 SPACE    &kp LGUI          &kp RCTRL         &kp RSHFT
+                                                                        &kp LSHFT         &key_repeat       &kp RALT >; };
     FN_1 { label = "FN_1"; bindings = <
-&kp F11           &kp F1            &kp F2            &kp F3            &kp F4            &kp F5            &kp F6            &kp F7            &kp F8            &kp F9            &kp F10           &kp F12
-&kp GRAVE         &kp PG_UP         &kp HOME          &kp UP            &kp END           &kp INS           &kp C_PREV        &mkp MB4          &msc SCRL_UP      &mkp MB5          &kp C_VOL_UP      &kp C_BRI_UP
-&mo FN_2          &kp PG_DN         &kp LEFT          &kp DOWN          &kp RIGHT         &kp DEL           &kp C_NEXT        &msc SCRL_LEFT    &msc SCRL_DOWN    &msc SCRL_RIGHT   &kp C_VOL_DN      &kp C_BRI_DN
-&trans            &kp MINUS         &kp EQUAL         &kp LBKT          &kp RBKT          &kp BSLH          &kp C_PP          &mkp LCLK         &mkp MCLK         &mkp RCLK         &kp C_MUTE        &trans
-                                                      &trans            &trans            &trans            &trans            &kp K_APP
-                                                                        &trans            &trans            &trans >; };
-    FN_2 { label = "FN_2"; bindings = <
-&bootloader       &bt BT_DISC 0     &bt BT_DISC 1     &bt BT_DISC 2     &bt BT_DISC 3     &bt BT_DISC 4     &studio_unlock    &kp KP_NLCK       &kp KP_DIVIDE     &kp KP_MULTIPLY   &kp KP_MINUS      &bootloader
-&bt BT_CLR        &bt BT_SEL 0      &bt BT_SEL 1      &bt BT_SEL 2      &bt BT_SEL 3      &bt BT_SEL 4      &kp PSCRN         &kp KP_N7         &kp KP_N8         &kp KP_N9         &kp KP_PLUS       &out OUT_BLE
-&none             &kp C_AC_HOME     &kp C_AC_BACK     &kp C_AC_REFRESH  &kp C_AC_FORWARD  &bt BT_PRV        &kp SLCK          &kp KP_N4         &kp KP_N5         &kp KP_N6         &kp KP_ENTER      &out OUT_USB
-&trans            &kp C_AC_SEARCH   &kp C_AL_EMAIL    &kp C_AL_CALC     &kp C_AL_WWW      &bt BT_NXT        &kp PAUSE_BREAK   &kp KP_N1         &kp KP_N2         &kp KP_N3         &kp KP_DOT        &trans
-                                                      &trans            &trans            &trans            &trans            &kp KP_N0
-                                                                        &trans            &trans            &trans >; };
+&kp F12           &kp F1            &kp F2            &kp F3            &kp F4            &kp F5            &kp F6            &kp F7            &kp F8            &kp F9            &kp F10           &kp F11
+&kp CAPS          &kp PG_UP         &kp BSPC          &kp UP            &kp DEL           &kp HOME          &kp C_PREV        &kp PSCRN         &msc SCRL_UP      &caps_word        &kp EQUAL         &kp C_VOL_UP
+&sk LCTRL         &kp PG_DN         &kp LEFT          &kp DOWN          &kp RIGHT         &kp END           &kp C_NEXT        &mkp MB4          &msc SCRL_DOWN    &mkp MB5          &kp MINUS         &kp C_VOL_DN
+&sk LSHFT         &kp ENTER         &mkp RCLK         &mkp MCLK         &mkp LCLK         &kp INS           &kp C_PP          &kp KP_PLUS       &kp KP_MINUS      &kp KP_MULTIPLY   &kp KP_DIVIDE     &kp C_MUTE
+                                                      &trans            &trans            &trans            &trans            &trans
+                                                                        &trans            &bt BT_CLR        &bootloader >; };
+//     FN_2 { label = "FN_2"; bindings = <
+// &bootloader       &bt BT_DISC 0     &bt BT_DISC 1     &bt BT_DISC 2     &bt BT_DISC 3     &bt BT_DISC 4     &studio_unlock    &kp KP_NLCK       &kp KP_DIVIDE     &kp KP_MULTIPLY   &kp KP_MINUS      &bootloader
+// &bt BT_CLR        &bt BT_SEL 0      &bt BT_SEL 1      &bt BT_SEL 2      &bt BT_SEL 3      &bt BT_SEL 4      &kp PSCRN         &kp KP_N7         &kp KP_N8         &kp KP_N9         &kp KP_PLUS       &out OUT_BLE
+// &none             &kp C_AC_HOME     &kp C_AC_BACK     &kp C_AC_REFRESH  &kp C_AC_FORWARD  &bt BT_PRV        &kp SLCK          &kp KP_N4         &kp KP_N5         &kp KP_N6         &kp KP_ENTER      &out OUT_USB
+// &trans            &kp C_AC_SEARCH   &kp C_AL_EMAIL    &kp C_AL_CALC     &kp C_AL_WWW      &bt BT_NXT        &kp PAUSE_BREAK   &kp KP_N1         &kp KP_N2         &kp KP_N3         &kp KP_DOT        &trans
+//                                                       &trans            &trans            &trans            &trans            &kp KP_N0
+//                                                                         &trans            &trans            &trans >; };
   };
 };

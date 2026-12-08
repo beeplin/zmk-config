@@ -3,7 +3,7 @@
 
 #define BASE 0
 #define FN_1 1
-#define FN_2 2
+// #define FN_2 2
 
 &transform0 {
     col-offset = <6>;
@@ -45,8 +45,8 @@
         /* optional features */
 
         // automouse-layer = <AUTOMSE>;
-        snipe-layers = <FN_1>;
-        scroll-layers = <FN_2>;
+        scroll-layers = <FN_1>;
+        // snipe-layers = <FN_2>;
 
         /* optional: ball action on specific layers */
         // arrows {
