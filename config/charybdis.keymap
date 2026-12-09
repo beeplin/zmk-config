@@ -3,7 +3,6 @@
 
 #define BASE 0
 #define FN_1 1
-// #define FN_2 2
 
 #define TAPPING_TERM_MS 150
 
@@ -29,7 +28,7 @@
                                                                         &kp LSHFT         &key_repeat       &kp RALT >; };
     FN_1 { label = "FN_1"; bindings = <
 &kp F12           &kp F1            &kp F2            &kp F3            &kp F4            &kp F5            &kp F6            &kp F7            &kp F8            &kp F9            &kp F10           &kp F11
-&kp CAPS          &kp PG_UP         &kp BSPC          &kp UP            &kp DEL           &kp HOME          &kp C_PREV        &kp PSCRN         &msc SCRL_UP      &caps_word        &kp EQUAL         &kp C_VOL_UP
+&kp CAPS          &kp PG_UP         &kp BSPC          &kp UP            &kp DEL           &kp HOME          &kp C_PREV        &kp PSCRN         &msc SCRL_UP      &kp K_APP         &kp EQUAL         &kp C_VOL_UP
 &sk LCTRL         &kp PG_DN         &kp LEFT          &kp DOWN          &kp RIGHT         &kp END           &kp C_NEXT        &mkp MB4          &msc SCRL_DOWN    &mkp MB5          &kp MINUS         &kp C_VOL_DN
 &sk LSHFT         &kp ENTER         &mkp RCLK         &mkp MCLK         &mkp LCLK         &kp INS           &kp C_PP          &kp KP_PLUS       &kp KP_MINUS      &kp KP_MULTIPLY   &kp KP_DIVIDE     &kp C_MUTE
                                                       &trans            &trans            &trans            &trans            &trans
