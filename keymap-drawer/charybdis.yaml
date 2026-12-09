@@ -79,7 +79,7 @@ layers:
   - $$mdi:skip-previous$$
   - $$mdi:printer-outline$$
   - $$mdi:pan-up$$
-  - $$mdi:alpha-w-box$$
+  - APP
   - {t: '=', s: +}
   - $$mdi:volume-high$$
   - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
