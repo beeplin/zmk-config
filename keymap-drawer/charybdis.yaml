@@ -70,18 +70,18 @@ layers:
   - F9
   - F10
   - F11
-  - $$mdi:apple-keyboard-caps$$
+  - KP PLUS
   - PGUP
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:arrow-up-bold$$
   - $$mdi:backspace-reverse-outline$$
   - HOME
   - $$mdi:volume-high$$
-  - $$mdi:printer-outline$$
+  - $$mdi:apple-keyboard-caps$$
   - $$mdi:pan-up$$
   - APP
   - {t: '=', s: +}
-  - KP PLUS
+  - KP MINUS
   - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
   - PGDN
   - $$mdi:arrow-left-bold$$
@@ -93,7 +93,7 @@ layers:
   - $$mdi:pan-down$$
   - MB5
   - {t: '-', s: _}
-  - KP MINUS
+  - KP MULTIPLY
   - {t: '$$mdi:apple-keyboard-shift$$', h: '$$mdi:gesture-tap-hold$$'}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:mouse-right-click-outline$$
@@ -104,8 +104,8 @@ layers:
   - $$mdi:skip-previous$$
   - $$mdi:play-pause$$
   - $$mdi:skip-next$$
+  - KP 0
   - KP DIVIDE
-  - KP MULTIPLY
   - {t: '$$mdi:menu-down$$', type: trans}
   - {type: held}
   - {t: '$$mdi:menu-down$$', type: trans}
