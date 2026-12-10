@@ -77,9 +77,9 @@ layers:
   - $$mdi:backspace-reverse-outline$$
   - HOME
   - $$mdi:volume-high$$
-  - $$mdi:apple-keyboard-caps$$
-  - $$mdi:pan-up$$
   - APP
+  - $$mdi:pan-up$$
+  - $$mdi:apple-keyboard-caps$$
   - {t: '=', s: +}
   - KP MINUS
   - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
