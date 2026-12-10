@@ -76,36 +76,36 @@ layers:
   - $$mdi:arrow-up-bold$$
   - $$mdi:backspace-reverse-outline$$
   - HOME
-  - $$mdi:skip-previous$$
+  - $$mdi:volume-high$$
   - $$mdi:printer-outline$$
   - $$mdi:pan-up$$
   - APP
   - {t: '=', s: +}
-  - $$mdi:volume-high$$
+  - KP PLUS
   - {t: '$$mdi:apple-keyboard-control$$', h: '$$mdi:gesture-tap-hold$$'}
   - PGDN
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
   - END
-  - $$mdi:skip-next$$
+  - $$mdi:volume-low$$
   - MB4
   - $$mdi:pan-down$$
   - MB5
   - {t: '-', s: _}
-  - $$mdi:volume-low$$
+  - KP MINUS
   - {t: '$$mdi:apple-keyboard-shift$$', h: '$$mdi:gesture-tap-hold$$'}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:mouse-right-click-outline$$
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-left-click-outline$$
   - INS
-  - $$mdi:play-pause$$
-  - KP PLUS
-  - KP MINUS
-  - KP MULTIPLY
-  - KP DIVIDE
   - $$mdi:volume-off$$
+  - $$mdi:skip-previous$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-next$$
+  - KP DIVIDE
+  - KP MULTIPLY
   - {t: '$$mdi:menu-down$$', type: trans}
   - {type: held}
   - {t: '$$mdi:menu-down$$', type: trans}
